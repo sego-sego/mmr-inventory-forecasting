@@ -1,0 +1,19 @@
+cff-version: 1.2.0
+message: "If you use this code or data, please cite the article."
+title: "Probabilistic forecasting and inventory management of medical supplies: surrogate model and computational experiment"
+authors:
+  - family-names: "Karpov"
+    given-names: "K.O."
+  - family-names: "Karpov"
+    given-names: "O.E."
+  - family-names: "Ekimova"
+    given-names: "K.V."
+  - family-names: "Nikitenko"
+    given-names: "D.N."
+    orcid: "https://orcid.org/0000-0002-7083-8111"
+  - family-names: "Hramov"
+    given-names: "A.E."
+    orcid: "https://orcid.org/0000-0003-2787-2530"
+version: "1.0"
+date-released: "2026-12-01"
+license: MIT
